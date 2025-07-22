@@ -1,6 +1,6 @@
 package javaSessions;
 
-public class P5_IncrementAndDecrementOperators {
+public class P05_IncrementAndDecrementOperators {
 
 	public static void main(String[] args) {
 

@@ -1,6 +1,6 @@
 package javaSessions;
 
-public class P6_MathematicalOperations {
+public class P06_MathematicalOperations {
 
 	public static void main(String[] args) {
 

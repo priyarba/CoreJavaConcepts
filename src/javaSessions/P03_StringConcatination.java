@@ -1,6 +1,6 @@
 package javaSessions;
 
-public class P3_StringConcatination {
+public class P03_StringConcatination {
 
 	public static void main(String[] args) {
 		//Non primitive data type

@@ -1,6 +1,6 @@
 package javaSessions;
 
-public class P4_TypeCastingConcept {
+public class P04_TypeCastingConcept {
 
 	public static void main(String[] args) {
 		

@@ -44,7 +44,11 @@ public class P16_User {
 		System.out.println(u2.name+" "+u2.age+" "+u2.city); //Suma 40 Canada
 		System.out.println(u3.name+" "+u3.age+" "+u3.city); //Piyush 28 Bangalore
 		
+		//Garbage collection is a method of destroying the objects with null object reference or no references
 		
+		u1=u2=u3;
+		
+		//u1=u2=u3=u4;
 		
 		
 		

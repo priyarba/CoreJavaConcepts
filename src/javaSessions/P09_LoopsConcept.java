@@ -1,6 +1,6 @@
 package javaSessions;
 
-public class P9_LoopsConcept {
+public class P09_LoopsConcept {
 
 	public static void main(String[] args) {
 
@@ -59,7 +59,7 @@ public class P9_LoopsConcept {
 		}
 		
 		//When to use while loop:
-		//when numer of iterations are not fixed then use while loop
+		//when number of iterations are not fixed then use while loop
 		//Eg: Calender handling; 
 		//Infinite scrolling on fb, linkedIn, 
 		//wait for element on page

@@ -1,6 +1,6 @@
-package javaSessions;
+  package javaSessions;
 
-public class P7_IfElseConcept {
+public class P07_IfElseConcept {
 
 	public static void main(String[] args) {
 
@@ -52,7 +52,7 @@ public class P7_IfElseConcept {
 		
 		
 		//-----------------------------------------
-		//Coparing primitive data type: ==
+		//Copmaring primitive data type: ==
 		//Comparing non-primitive data type: .equals()
 		//if-elseif-elseif-else
 		String browser="chrome";

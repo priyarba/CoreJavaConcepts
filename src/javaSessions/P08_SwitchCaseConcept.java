@@ -1,6 +1,6 @@
 package javaSessions;
 
-public class P8_SwitchCaseConcept {
+public class P08_SwitchCaseConcept {
 
 	public static void main(String[] args) {
 

@@ -1,4 +1,4 @@
-package javaSessions;
+ package javaSessions;
 
 public class P02_DataTypes {
 
